@@ -1,0 +1,60 @@
+{"created_at": "2026-01-05", "job_id": 1, "preferred_skills": ["Data Analysis", "Machine Learning"], "required_skills": ["Node.js", "Data Analysis", "SQL"], "title": "Data Analyst"}
+{"created_at": "2026-02-04", "job_id": 2, "preferred_skills": ["NodeJS", "Python"], "required_skills": ["CSS", "C++", "Node.js"], "title": "Data Analyst"}
+{"created_at": "2026-02-13", "job_id": 3, "preferred_skills": ["SQL", "Machine Learning"], "required_skills": ["python ", "NodeJS", "SQL"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-04-13", "job_id": 4, "preferred_skills": ["NodeJS", "Data Analysis"], "required_skills": ["Java", "Machine Learning", "CSS"], "title": "Data Analyst"}
+{"created_at": "2026-03-11", "job_id": 5, "preferred_skills": ["SQL", "HTML"], "required_skills": ["python ", "SQL", "JavaScript"], "title": "AI Engineer"}
+{"created_at": "2026-02-09", "job_id": 6, "preferred_skills": ["python ", "NodeJS"], "required_skills": ["Node.js", "NodeJS", "python "], "title": "Data Analyst"}
+{"created_at": "2026-02-27", "job_id": 7, "preferred_skills": ["Java", "Machine Learning"], "required_skills": ["Machine Learning", "HTML", "SQL"], "title": "Data Analyst"}
+{"created_at": "2026-01-10", "job_id": 8, "preferred_skills": ["SQL", "Node.js"], "required_skills": ["Python", "NodeJS", "HTML"], "title": "Python Developer"}
+{"created_at": "2026-01-04", "job_id": 9, "preferred_skills": ["NodeJS", "Data Analysis"], "required_skills": ["CSS", "JavaScript", "SQL"], "title": "AI Engineer"}
+{"created_at": "2026-01-31", "job_id": 10, "preferred_skills": ["Python", "Java"], "required_skills": ["Java", "HTML", "Machine Learning"], "title": "Python Developer"}
+{"created_at": "2026-03-19", "job_id": 11, "preferred_skills": ["SQL", "HTML"], "required_skills": ["CSS", "NodeJS", "JavaScript"], "title": "Python Developer"}
+{"created_at": "2026-04-08", "job_id": 12, "preferred_skills": ["NodeJS", "JavaScript"], "required_skills": ["Java", "CSS", "Machine Learning"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-02-10", "job_id": 13, "preferred_skills": ["Data Analysis", "NodeJS"], "required_skills": ["python ", "HTML", "Java"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-03-05", "job_id": 14, "preferred_skills": ["python ", "Python"], "required_skills": ["CSS", "Node.js", "C++"], "title": "AI Engineer"}
+{"created_at": "2026-04-01", "job_id": 15, "preferred_skills": ["python ", "Node.js"], "required_skills": ["Data Analysis", "SQL", "JavaScript"], "title": "Data Analyst"}
+{"created_at": "2026-01-16", "job_id": 16, "preferred_skills": ["Node.js", "Machine Learning"], "required_skills": ["Machine Learning", "C++", "HTML"], "title": "AI Engineer"}
+{"created_at": "2026-04-14", "job_id": 17, "preferred_skills": ["Java", "Machine Learning"], "required_skills": ["Java", "python ", "Machine Learning"], "title": "Python Developer"}
+{"created_at": "2026-03-11", "job_id": 18, "preferred_skills": ["JavaScript", "python "], "required_skills": ["CSS", "NodeJS", "JavaScript"], "title": "Web Developer"}
+{"created_at": "2026-04-12", "job_id": 19, "preferred_skills": ["JavaScript", "CSS"], "required_skills": ["Node.js", "JavaScript", "Java"], "title": "AI Engineer"}
+{"created_at": "2026-01-31", "job_id": 20, "preferred_skills": ["python ", "C++"], "required_skills": ["NodeJS", "Data Analysis", "C++"], "title": "AI Engineer"}
+{"created_at": "2026-03-01", "job_id": 21, "preferred_skills": ["Data Analysis", "HTML"], "required_skills": ["Machine Learning", "Python", "NodeJS"], "title": "Data Analyst"}
+{"created_at": "2026-02-20", "job_id": 22, "preferred_skills": ["python ", "JavaScript"], "required_skills": ["Data Analysis", "Java", "HTML"], "title": "Data Analyst"}
+{"created_at": "2026-01-10", "job_id": 23, "preferred_skills": ["SQL", "JavaScript"], "required_skills": ["JavaScript", "Machine Learning", "Data Analysis"], "title": "Web Developer"}
+{"created_at": "2026-02-14", "job_id": 24, "preferred_skills": ["Machine Learning", "JavaScript"], "required_skills": ["Java", "NodeJS", "python "], "title": "Web Developer"}
+{"created_at": "2026-03-06", "job_id": 25, "preferred_skills": ["Java", "JavaScript"], "required_skills": ["Java", "Data Analysis", "HTML"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-01-21", "job_id": 26, "preferred_skills": ["Java", "Node.js"], "required_skills": ["Python", "python ", "Data Analysis"], "title": "AI Engineer"}
+{"created_at": "2026-02-02", "job_id": 27, "preferred_skills": ["Data Analysis", "Node.js"], "required_skills": ["NodeJS", "C++", "JavaScript"], "title": "Python Developer"}
+{"created_at": "2026-03-20", "job_id": 28, "preferred_skills": ["Node.js", "Java"], "required_skills": ["C++", "CSS", "Data Analysis"], "title": "Data Analyst"}
+{"created_at": "2026-05-01", "job_id": 29, "preferred_skills": ["CSS", "Java"], "required_skills": ["Data Analysis", "python ", "JavaScript"], "title": "Web Developer"}
+{"created_at": "2026-02-13", "job_id": 30, "preferred_skills": ["CSS", "HTML"], "required_skills": ["HTML", "Java", "CSS"], "title": "Web Developer"}
+{"created_at": "2026-02-03", "job_id": 31, "preferred_skills": ["python ", "Python"], "required_skills": ["HTML", "Python", "CSS"], "title": "Web Developer"}
+{"created_at": "2026-03-05", "job_id": 32, "preferred_skills": ["SQL", "HTML"], "required_skills": ["CSS", "C++", "HTML"], "title": "Python Developer"}
+{"created_at": "2026-02-01", "job_id": 33, "preferred_skills": ["CSS", "Node.js"], "required_skills": ["CSS", "Data Analysis", "Node.js"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-01-21", "job_id": 34, "preferred_skills": ["Machine Learning", "python "], "required_skills": ["CSS", "SQL", "Node.js"], "title": "Python Developer"}
+{"created_at": "2026-03-19", "job_id": 35, "preferred_skills": ["Machine Learning", "C++"], "required_skills": ["Machine Learning", "SQL", "JavaScript"], "title": "Data Analyst"}
+{"created_at": "2026-01-17", "job_id": 36, "preferred_skills": ["JavaScript", "NodeJS"], "required_skills": ["Java", "NodeJS", "CSS"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-03-01", "job_id": 37, "preferred_skills": ["python ", "NodeJS"], "required_skills": ["NodeJS", "Data Analysis", "CSS"], "title": "AI Engineer"}
+{"created_at": "2026-01-07", "job_id": 38, "preferred_skills": ["C++", "Java"], "required_skills": ["python ", "Node.js", "Machine Learning"], "title": "Python Developer"}
+{"created_at": "2026-04-15", "job_id": 39, "preferred_skills": ["SQL", "C++"], "required_skills": ["Node.js", "SQL", "HTML"], "title": "AI Engineer"}
+{"created_at": "2026-03-07", "job_id": 40, "preferred_skills": ["C++", "Java"], "required_skills": ["NodeJS", "HTML", "JavaScript"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-05-01", "job_id": 41, "preferred_skills": ["Machine Learning", "Python"], "required_skills": ["Machine Learning", "JavaScript", "Node.js"], "title": "Python Developer"}
+{"created_at": "2026-02-15", "job_id": 42, "preferred_skills": ["C++", "JavaScript"], "required_skills": ["SQL", "Data Analysis", "Machine Learning"], "title": "Web Developer"}
+{"created_at": "2026-02-06", "job_id": 43, "preferred_skills": ["Machine Learning", "HTML"], "required_skills": ["Python", "JavaScript", "Node.js"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-04-04", "job_id": 44, "preferred_skills": ["SQL", "Java"], "required_skills": ["Data Analysis", "Python", "python "], "title": "Data Analyst"}
+{"created_at": "2026-03-14", "job_id": 45, "preferred_skills": ["Python", "SQL"], "required_skills": ["NodeJS", "SQL", "JavaScript"], "title": "Python Developer"}
+{"created_at": "2026-02-19", "job_id": 46, "preferred_skills": ["Data Analysis", "Node.js"], "required_skills": ["Data Analysis", "C++", "NodeJS"], "title": "Python Developer"}
+{"created_at": "2026-01-16", "job_id": 47, "preferred_skills": ["Node.js", "HTML"], "required_skills": ["Data Analysis", "Machine Learning", "JavaScript"], "title": "Web Developer"}
+{"created_at": "2026-05-01", "job_id": 48, "preferred_skills": ["NodeJS", "JavaScript"], "required_skills": ["Java", "python ", "SQL"], "title": "Web Developer"}
+{"created_at": "2026-03-06", "job_id": 49, "preferred_skills": ["HTML", "Data Analysis"], "required_skills": ["NodeJS", "Java", "C++"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-03-08", "job_id": 50, "preferred_skills": ["Java", "NodeJS"], "required_skills": ["Python", "JavaScript", "CSS"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-04-30", "job_id": 51, "preferred_skills": ["Data Analysis", "Java"], "required_skills": ["Machine Learning", "Java", "HTML"], "title": "Data Analyst"}
+{"created_at": "2026-03-17", "job_id": 52, "preferred_skills": ["SQL", "HTML"], "required_skills": ["HTML", "NodeJS", "Java"], "title": "Data Analyst"}
+{"created_at": "2026-02-08", "job_id": 53, "preferred_skills": ["Data Analysis", "Machine Learning"], "required_skills": ["NodeJS", "Data Analysis", "CSS"], "title": "Web Developer"}
+{"created_at": "2026-02-23", "job_id": 54, "preferred_skills": ["NodeJS", "CSS"], "required_skills": ["Machine Learning", "Python", "NodeJS"], "title": "Python Developer"}
+{"created_at": "2026-03-25", "job_id": 55, "preferred_skills": ["HTML", "Machine Learning"], "required_skills": ["HTML", "Node.js", "Python"], "title": "Data Analyst"}
+{"created_at": "2026-03-03", "job_id": 56, "preferred_skills": ["JavaScript", "Python"], "required_skills": ["HTML", "JavaScript", "C++"], "title": "Web Developer"}
+{"created_at": "2026-01-05", "job_id": 57, "preferred_skills": ["SQL", "Java"], "required_skills": ["Java", "Data Analysis", "HTML"], "title": "AI Engineer"}
+{"created_at": "2026-02-23", "job_id": 58, "preferred_skills": ["Python", "Machine Learning"], "required_skills": ["HTML", "python ", "C++"], "title": "Data Analyst"}
+{"created_at": "2026-04-28", "job_id": 59, "preferred_skills": ["SQL", "Data Analysis"], "required_skills": ["Java", "SQL", "C++"], "title": "Web Developer"}
+{"created_at": "2026-02-11", "job_id": 60, "preferred_skills": ["Data Analysis", "C++"], "required_skills": ["Machine Learning", "Python", "Java"], "title": "Web Developer"}
